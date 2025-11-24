@@ -1,4 +1,4 @@
-# succotash
+# ViscoPlasticity
 vimプラグインのヘルプファイルを自動生成する。
 
 ##概要
