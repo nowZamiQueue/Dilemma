@@ -1,4 +1,4 @@
-# ViscoPlasticity
+# smiley-lang
 vimプラグインのヘルプファイルを自動生成する。
 
 ##概要
