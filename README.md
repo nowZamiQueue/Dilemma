@@ -1,4 +1,4 @@
-# smiley-lang
+# Dilemma
 vimプラグインのヘルプファイルを自動生成する。
 
 ##概要
